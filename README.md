@@ -80,4 +80,4 @@ php tests/smoke.php
 
 ## 📄 License
 
-MIT © [David Medel](https://davidmedel.es)
+MIT License — Built by [David Medel](https://davidmedel.es) ([Medel Platforms](https://medel.es)).
