@@ -1,0 +1,44 @@
+{
+    "name": "medel/waf-sdk",
+    "description": "Zero-dependency PHP 8.1+ micro-WAF, SQLite WAL rate limiter, SSRF/SQLi/XSS payload inspector, and strict HTTP security headers middleware.",
+    "type": "library",
+    "keywords": [
+        "waf",
+        "security",
+        "cybersecurity",
+        "php",
+        "rate-limiter",
+        "sqlite",
+        "firewall",
+        "xss",
+        "sqli",
+        "security-headers",
+        "zero-dependencies"
+    ],
+    "homepage": "https://github.com/davidmedeel/medel-waf-sdk",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "David Medel",
+            "email": "hey@davidmedel.es",
+            "homepage": "https://davidmedel.es"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "ext-pdo_sqlite": "Enables persistent SQLite WAL rate limiting (falls back to in-memory storage automatically)."
+    },
+    "autoload": {
+        "psr-4": {
+            "Medel\\Waf\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/smoke.php"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
